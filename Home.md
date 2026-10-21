@@ -34,11 +34,6 @@ ROS 2 开发、定位与姿态处理，以及 Navigation2 机制与工程接入�
 
 - [Nav2 Controller Server执行流程](Nav2-Controller-Server)：FollowPath 主循环与 computeAndPublishVelocity 子流程的时序速览。
 - [Nav2 Controller体系与路径处理](Nav2-Controller-Path-Handling)：插件接口、机器人状态输入、路径裁剪、坐标变换与碰撞检测。
-
-<a name="nav2-velocity"></a>
-
-### 速度指令链
-
 - [Nav2速度平滑与碰撞监测机制](Nav2-Velocity-Smoother-Collision-Monitor)：velocity_smoother 与 collision_monitor 的工作原理、参数和配置方法。
 
 <a name="nav2-behavior"></a>
