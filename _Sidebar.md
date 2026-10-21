@@ -23,6 +23,10 @@
 - [Server 执行流程](Nav2-Controller-Server)
 - [体系与路径处理](Nav2-Controller-Path-Handling)
 
+**速度指令链**
+
+- [速度平滑与碰撞监测机制](Nav2-Velocity-Smoother-Collision-Monitor)
+
 **Behavior 与导航任务**
 
 - [Behavior 机制与插件开发](Nav2-Behavior-Plugins)
